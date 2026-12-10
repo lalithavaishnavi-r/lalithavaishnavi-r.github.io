@@ -1,0 +1,28 @@
+{
+  "name": "Lalitha Vaishnavi R — Counselling Psychology Portfolio",
+  "short_name": "Lalitha Vaishnavi R",
+  "description": "Portfolio of Lalitha Vaishnavi R, M.Sc. Counselling Psychology graduate focused on child and adolescent wellbeing, student support, and psychological research.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#FAF7F2",
+  "theme_color": "#385A4B",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "favicon-32x32.png",
+      "sizes": "32x32",
+      "type": "image/png"
+    }
+  ]
+}

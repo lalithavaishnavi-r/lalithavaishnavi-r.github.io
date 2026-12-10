@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="LV Monogram">
+  <defs>
+    <linearGradient id="sageGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#385A4B" />
+      <stop offset="100%" stop-color="#264035" />
+    </linearGradient>
+  </defs>
+  <circle cx="32" cy="32" r="30" fill="url(#sageGrad)" />
+  <circle cx="32" cy="32" r="26.5" fill="none" stroke="#FAF7F2" stroke-opacity="0.22" stroke-width="1.2" stroke-dasharray="3 2.5" />
+  <circle cx="51" cy="13" r="3.5" fill="#C07453" stroke="#FAF7F2" stroke-width="1.2" />
+  <text
+    x="32"
+    y="39.5"
+    text-anchor="middle"
+    font-family="Georgia, 'Times New Roman', serif"
+    font-size="24"
+    font-weight="600"
+    letter-spacing="0.5"
+    fill="#FAF7F2"
+  >LV</text>
+</svg>
